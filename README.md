@@ -2,10 +2,10 @@
 
 **Senior Backend Engineer** focused on Laravel, legacy modernization and high-load systems.
 
--  Currently at Amaris Consulting, working on RepairQ (Yii 1.1 legacy app and RepairQ Next, its Laravel + Vue successor)
--  Strong in PHP 7/8, Laravel, Yii, RDBMS tuning (PostgreSQL, MySQL) and AWS (SQS, S3, Lambda, CloudWatch)
--  I bridge monolithic legacy systems and modern architecture, with SOLID principles, clean code and CI/CD quality gates
--  Colombia (LATAM)
+- Currently at Amaris Consulting, working on RepairQ (Yii 1.1 legacy app and RepairQ Next, its Laravel + Vue successor)
+- Strong in PHP 7/8, Laravel, Yii, RDBMS tuning (PostgreSQL, MySQL) and AWS (SQS, S3, Lambda, CloudWatch)
+- I bridge monolithic legacy systems and modern architecture, with SOLID principles, clean code and CI/CD quality gates
+- Colombia (LATAM)
 
 ## Tech
 
