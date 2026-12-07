@@ -1,5 +1,3 @@
-# Hi, I'm Alec
-
 ![Alec Nino: now building](https://raw.githubusercontent.com/Alecnm/Alecnm/main/assets/now-building.svg)
 
 Senior backend and integration engineer (Go, Python, PHP, SQL), building toward forward-deployed AI engineering: agent workflows, MCP tooling, and production systems that have to work with legacy code.
