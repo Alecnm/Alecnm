@@ -2,23 +2,16 @@
 
 Senior backend and integration engineer (Go, Python, PHP, SQL), building toward forward-deployed AI engineering: agent workflows, MCP tooling, and production systems that have to work with legacy code.
 
-## Currently building (in progress)
-
-- **Agent workflows with LangGraph:** multi-agent orchestration with human-in-the-loop approval and Langfuse evaluations, as part of an agentic AI course. Capstone in development.
-- **Struktura MCP server (Go):** the MCP layer for a repository-mapping library for LLM workflows. Struktura is private for now, with a public version planned.
-
 ## What I work on
 
-- **Struktura** (Go): repository mapping for LLM workflows, with tree-sitter parsing, symbol ranking, and token budgets. Private for now.
+- **Struktura** (Go): repository mapping for LLM workflows, with tree-sitter parsing, symbol ranking, and token budgets. Private for now, public version planned.
 - **locations_api** (Go): a small read-only REST API with OpenAPI docs and deployment notes.
 
 ## Background
 
 - 6+ years building backend and integration systems in PHP (Laravel, Yii, Slim), Go, Python (FastAPI), and SQL.
-- **Real estate software:** rental-management platform work at InterServicios (Arrendasoft, now Nuby), including a real estate API restructure from Slim 3 to Slim 4. Earlier, a real estate investment platform in PHP.
-- Legacy modernization, event-driven processing with AWS SQS, idempotent integrations, and CI/CD quality gates.
-- At work: used AI agents for analysis, implementation, and review, and created MCP servers and tools.
-- Consulting work on insurance and government platforms, and payment integrations for small businesses.
+- **Real estate software:** rental-management platform work at InterServicios (Arrendasoft, now Nuby), including a Slim 3 to Slim 4 API restructure.
+- Legacy modernization and event-driven processing with AWS SQS, with idempotent integrations.
 
 ## Tech
 
@@ -41,7 +34,6 @@ Also: Yii, Slim, SQL Server, PostGIS, PHPUnit, Playwright, Graylog, Docker Compo
 **Building now (in progress)**
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=flat)
 ![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat)
 ![tree-sitter](https://img.shields.io/badge/tree--sitter-2E7D32?style=flat)
@@ -59,4 +51,8 @@ Coming soon on GitHub.
 
 ## GitHub activity
 
+![Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alecnm&theme=github_dark)
+
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Alecnm&theme=dark&hide_border=true)
+
+![Most used language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Alecnm&theme=github_dark)
