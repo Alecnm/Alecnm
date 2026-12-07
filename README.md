@@ -32,11 +32,9 @@ Senior backend and integration engineer (Go, Python, PHP, SQL), building toward 
 ![Laravel](https://skillicons.dev/icons?i=laravel)
 ![Vue](https://skillicons.dev/icons?i=vue)
 ![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
 ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 ![PostgreSQL](https://skillicons.dev/icons?i=postgres)
 ![MySQL](https://skillicons.dev/icons?i=mysql)
-![Redis](https://skillicons.dev/icons?i=redis)
 ![AWS](https://skillicons.dev/icons?i=aws)
 ![Docker](https://skillicons.dev/icons?i=docker)
 
