@@ -24,11 +24,34 @@ Senior backend and integration engineer (Go, Python, PHP, SQL), building toward 
 
 ## Tech
 
-**Production:** Go, Python (FastAPI), PHP (Laravel, Yii, Slim), Vue.js, JavaScript, SQL (PostgreSQL, MySQL, SQL Server), PostGIS, AWS (S3, SQS, Lambda, CloudWatch), Docker and Docker Compose, Playwright, PHPUnit, Graylog
+**Production**
 
-**Building now (in progress):** LangGraph, LangChain, Langfuse, Model Context Protocol (MCP), tree-sitter, Ollama (local models)
+![Go](https://skillicons.dev/icons?i=go)
+![Python](https://skillicons.dev/icons?i=python)
+![PHP](https://skillicons.dev/icons?i=php)
+![Laravel](https://skillicons.dev/icons?i=laravel)
+![Vue](https://skillicons.dev/icons?i=vue)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![Redis](https://skillicons.dev/icons?i=redis)
+![AWS](https://skillicons.dev/icons?i=aws)
+![Docker](https://skillicons.dev/icons?i=docker)
 
-**Learning:** agentic evaluation (golden datasets, LLM-as-a-judge), retrieval-augmented generation (RAG), pgvector
+Also: Yii, Slim, SQL Server, PostGIS, PHPUnit, Playwright, Graylog, Docker Compose.
+
+**Building now (in progress)**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=flat)
+![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat)
+![tree-sitter](https://img.shields.io/badge/tree--sitter-2E7D32?style=flat)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+
+**Learning:** agent evaluation (golden datasets, LLM-as-a-judge), retrieval-augmented generation (RAG), pgvector
 
 ## Portfolio
 
