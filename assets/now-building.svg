@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#1b263b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <text x="40" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e0e1dd">Alec Nino</text>
+  <text x="40" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#778da9">Backend and integration engineer · Go · Python · PHP · SQL · AWS</text>
+  <line x1="40" y1="116" x2="860" y2="116" stroke="#415a77" stroke-width="1"/>
+  <text x="40" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffd166">Building now (in progress)</text>
+  <text x="40" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0e1dd">LangGraph agents · MCP servers · Langfuse evaluations · Struktura (repo mapping for LLM workflows)</text>
+  <text x="40" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#778da9">Targeting Forward Deployed AI Engineer roles</text>
+</svg>
