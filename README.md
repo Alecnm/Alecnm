@@ -1,5 +1,7 @@
 # Hi, I'm Alec
 
+![Alec Nino: now building](https://raw.githubusercontent.com/Alecnm/Alecnm/main/assets/now-building.svg)
+
 Senior backend and integration engineer (Go, Python, PHP, SQL), building toward forward-deployed AI engineering: agent workflows, MCP tooling, and production systems that have to work with legacy code.
 
 ## Currently building (in progress)
@@ -15,20 +17,18 @@ Senior backend and integration engineer (Go, Python, PHP, SQL), building toward 
 ## Background
 
 - 6+ years building backend and integration systems in PHP (Laravel, Yii, Slim), Go, Python (FastAPI), and SQL.
+- **Real estate software:** rental-management platform work at InterServicios (Arrendasoft, now Nuby), including a real estate API restructure from Slim 3 to Slim 4. Earlier, a real estate investment platform in PHP.
 - Legacy modernization, event-driven processing with AWS SQS, idempotent integrations, and CI/CD quality gates.
 - At work: used AI agents for analysis, implementation, and review, and created MCP servers and tools.
 - Consulting work on insurance and government platforms, and payment integrations for small businesses.
 
 ## Tech
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**Production:** Go, Python (FastAPI), PHP (Laravel, Yii, Slim), Vue.js, JavaScript, SQL (PostgreSQL, MySQL, SQL Server), PostGIS, AWS (S3, SQS, Lambda, CloudWatch), Docker and Docker Compose, Playwright, PHPUnit, Graylog
+
+**Building now (in progress):** LangGraph, LangChain, Langfuse, Model Context Protocol (MCP), tree-sitter, Ollama (local models)
+
+**Learning:** agentic evaluation (golden datasets, LLM-as-a-judge), retrieval-augmented generation (RAG), pgvector
 
 ## Portfolio
 
@@ -38,6 +38,6 @@ Coming soon on GitHub.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alecnm/)
 
-## GitHub stats
+## GitHub activity
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alecnm&layout=compact&theme=default)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Alecnm&theme=dark&hide_border=true)
