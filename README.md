@@ -1,16 +1,22 @@
 # Hi, I'm Alec
 
-Senior backend and integration engineer (Go, Python, PHP, SQL) moving into forward-deployed AI engineering: LLM tooling, agent workflows, and production systems that have to work with legacy code.
+Senior backend and integration engineer (Go, Python, PHP, SQL), building toward forward-deployed AI engineering: agent workflows, MCP tooling, and production systems that have to work with legacy code.
 
-## What I'm working on
+## Currently building (in progress)
 
-- **Struktura** (Go): a repository-mapping library for LLM workflows, with tree-sitter parsing, symbol ranking, and token budgets. Private for now. A public version with an MCP server is in progress.
+- **Agent workflows with LangGraph:** multi-agent orchestration with human-in-the-loop approval and Langfuse evaluations, as part of an agentic AI course. Capstone in development.
+- **Struktura MCP server (Go):** the MCP layer for a repository-mapping library for LLM workflows. Struktura is private for now, with a public version planned.
+
+## What I work on
+
+- **Struktura** (Go): repository mapping for LLM workflows, with tree-sitter parsing, symbol ranking, and token budgets. Private for now.
 - **locations_api** (Go): a small read-only REST API with OpenAPI docs and deployment notes.
 
 ## Background
 
 - 6+ years building backend and integration systems in PHP (Laravel, Yii, Slim), Go, Python (FastAPI), and SQL.
 - Legacy modernization, event-driven processing with AWS SQS, idempotent integrations, and CI/CD quality gates.
+- At work: used AI agents for analysis, implementation, and review, and created MCP servers and tools.
 - Consulting work on insurance and government platforms, and payment integrations for small businesses.
 
 ## Tech
