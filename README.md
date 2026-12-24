@@ -1,35 +1,43 @@
 ![Alec Nino: now building](https://raw.githubusercontent.com/Alecnm/Alecnm/main/assets/now-building.svg)
 
-Senior backend and integration engineer (Go, Python, PHP, SQL), building toward forward-deployed AI engineering: agent workflows, MCP tooling, and production systems that have to work with legacy code.
+Forward Deployed AI Engineer and Senior Backend Engineer with 6+ years of experience taking ambiguous technical problems from client discovery to production delivery. Builds tool-using AI systems that connect LLMs and agentic workflows to enterprise APIs and data pipelines, with focus on MCP, retrieval-augmented generation (RAG), context engineering, evaluation harnesses, and production reliability.
 
-## What I work on
+## Projects & Open Source
 
-- **Struktura** (Go): repository mapping for LLM workflows, with tree-sitter parsing, symbol ranking, and token budgets. Private for now, public version planned.
+- **Struktura: Go AST mapper & MCP server** (03/2026 – Present): Go reimplementation of Aider's RepoMapper AST repository mapping library and MCP server for token-efficient AI coding context. Private for now, public version planned.
+- **Applied AI & Async Automation Suite: Python LLM orchestration** (2025 – 2026): Modular Python (FastAPI, Pydantic, Asyncio) LLM orchestration, structured output, and evaluation suite.
+- **EdTech Gamification Platform MVP: Go / SvelteKit** (2026): Full-stack web MVP with Go backend, Svelte/SvelteKit frontend, and PostgreSQL for educators.
 - **locations_api** (Go): a small read-only REST API with OpenAPI docs and deployment notes.
 
-## Background
+## Experience
 
-- 6+ years building backend and integration systems in PHP (Laravel, Yii, Slim), Go, Python (FastAPI), and SQL.
-- **Real estate software:** rental-management platform work at InterServicios (Arrendasoft, now Nuby), including a Slim 3 to Slim 4 API restructure.
-- Legacy modernization and event-driven processing with AWS SQS, with idempotent integrations.
+- **Amaris Consulting:** Senior Software Engineer – Cloud, Integrations & AI Workflows (12/2023 – Present)
+- **Rivka Development:** Senior Backend & AI Integration Engineer (06/2023 – 12/2023)
+- **Handtag:** Backend & Automation Engineer (01/2023 – 06/2023)
+- **InterServicios S.A.S:** Software Developer (01/2021 – 01/2023)
 
-## Tech
-
-**Production**
+## Technical Skills
 
 ![Go](https://skillicons.dev/icons?i=go)
 ![Python](https://skillicons.dev/icons?i=python)
 ![PHP](https://skillicons.dev/icons?i=php)
 ![Laravel](https://skillicons.dev/icons?i=laravel)
 ![Vue](https://skillicons.dev/icons?i=vue)
-![JavaScript](https://skillicons.dev/icons?i=js)
 ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 ![PostgreSQL](https://skillicons.dev/icons?i=postgres)
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![AWS](https://skillicons.dev/icons?i=aws)
 ![Docker](https://skillicons.dev/icons?i=docker)
 
-Also: Yii, Slim, SQL Server, PostGIS, PHPUnit, Playwright, Graylog, Docker Compose.
+**Languages:** Python, TypeScript, Go (Golang), JavaScript, SQL, PHP
+
+**Frameworks & libraries:** FastAPI, Pydantic, SQLAlchemy, LangChain, LangGraph, NestJS, Fastify, Vercel AI SDK, React, Vue 3, SvelteKit, Laravel, Yii 1.1 / Yii2
+
+**Data & storage:** PostgreSQL, PostGIS, MySQL (InnoDB), Redis, MongoDB, Elasticsearch, Memcached, Drizzle ORM
+
+**Cloud & DevOps:** AWS (Bedrock, SQS, S3, ECS, CloudWatch), Docker, Terraform, GitHub Actions, OpenTelemetry, Graylog, Cloudflare R2, BullMQ, RabbitMQ, Amazon MQ
+
+**AI & tooling:** Model Context Protocol (MCP), Playwright, Playwright MCP, GraphQL, gRPC, Protobuf, WebAuthn, OAuth 2.0, faster-whisper, Ollama
 
 **Building now (in progress)**
 
@@ -38,8 +46,6 @@ Also: Yii, Slim, SQL Server, PostGIS, PHPUnit, Playwright, Graylog, Docker Compo
 ![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat)
 ![tree-sitter](https://img.shields.io/badge/tree--sitter-2E7D32?style=flat)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-
-**Learning:** agent evaluation (golden datasets, LLM-as-a-judge), retrieval-augmented generation (RAG), pgvector
 
 ## Portfolio
 
