@@ -1,4 +1,6 @@
-![Alec Nino: now building](https://raw.githubusercontent.com/Alecnm/Alecnm/main/assets/now-building.svg)
+# Alec Nino
+
+**Senior AI Engineer & Forward Deployed Engineer · Agentic Workflows, MCP & RAG · Python, Go & Cloud Architecture**
 
 Forward Deployed AI Engineer and Senior Backend Engineer with 6+ years of experience taking ambiguous technical problems from client discovery to production delivery. Builds tool-using AI systems that connect LLMs and agentic workflows to enterprise APIs and data pipelines, with focus on MCP, retrieval-augmented generation (RAG), context engineering, evaluation harnesses, and production reliability.
 
